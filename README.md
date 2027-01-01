@@ -5,31 +5,58 @@
 </p>
 
 Airline pilot who writes software on layovers. Everything below exists
-because I needed it in the cockpit, or because I couldn't stop thinking
-about it at cruise.
+because I needed it in the cockpit, because I wanted to play it, or because
+I couldn't stop thinking about it at cruise.
+
+Most of the code lives in private repos, so this page is the tour.
 
 ### Cockpit software
 
-- **[JetMastery](https://jetmastery.com)** · pilot logbook · live
-- **NavlogMap** · the navlog, on a map · beta
-- **RWY Wind** · runway wind math · flying with me
-- **Brifing** · lessons and a question bank · daily driver
-- **TalkToMyATC** · radio practice · early days
+- **[JetMastery](https://jetmastery.com)** · pilot logbook, plus salary
+  and time calculators · live
+- **[RWY Wind](https://apps.apple.com/app/id6795848029)** · runway wind math,
+  on the App Store and [on the web](https://wind.jetmastery.com) · live
+- **[NavlogMap](https://navlogmap.jetmastery.com)** · VFR planning: draw the
+  route on a map, get the navlog with wind and fuel · web beta, mobile apps in
+  the works
+- **[TalkToMyATC](https://talktomyatc.com)** · radio phraseology in short
+  lessons, works offline · coming to Android
+- **Brifing** · lessons and a question bank. How I study for my own checks ·
+  daily driver
 
-### After hours
+### Games
 
 - **CanMMO** · Unity MMO with a dedicated server. The netcode wins every
   other week, but I'm keeping score.
-- **CanVPN** · a VPN, the whole stack · in progress
-- **Hikaye** · where the novel will live · building
-- **KernelLab** · syscalls, interrupts, paging and friends. The long game
+- **Pactline** · grand strategy. Starts in February 1952, ends in 2026, and
+  the spreadsheet underneath is the actual game.
+- **Far Post** · football management in the spirit of Championship Manager
+  03/04. The match engine is deterministic, so every lost final is
+  reproducible.
+
+### After hours
+
+- **CanVPN** · a VPN, the whole stack: server side, site, mobile and desktop
+  clients · in progress
+- **KernelLab** · fifteen labs from C pointers to a mini kernel. The long game
   is writing my own OS. Yes, everyone says that.
-- **A novel** · Turkish fantasy, in progress since forever. "I'll finish
-  it later" is a valid life strategy.
+- **DoItems** · a to-do list with its own server and native clients, because
+  apparently a text file was too easy.
+- **[CanMeter](https://github.com/Graumenth/CanMeter)** · passive damage meter
+  for AION 2, in Rust. Open source, currently parked.
+- **WoW addons** · a drawer full of Lua. Mostly small fixes for other people's
+  addons that annoyed me mid-raid.
+- **A novel** · Turkish fantasy, in progress since forever. I built a reader
+  site for it before finishing it, which tells you everything. "I'll finish it
+  later" is a valid life strategy.
 
 ### Tools I actually use
 
-C# / Unity · .NET · PHP · PostgreSQL · Redis · Docker · and lately C, on purpose
+**Most days:** C# / Unity · .NET · PHP · PostgreSQL · Redis · Docker
+
+**When the platform insists:** Kotlin · Swift · Dart / Flutter · Go · Rust · Lua
+
+**On purpose:** C
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Graumenth/Graumenth/output/github-contribution-grid-snake-dark.svg">
@@ -43,6 +70,7 @@ C# / Unity · .NET · PHP · PostgreSQL · Redis · Docker · and lately C, on p
   </picture>
 </p>
 
-Backend only. Please, no frontend. I'm begging you.
+Backend by choice. Every frontend above happened to me. Please, no more.
+I'm begging you.
 
 **Discord:** Helcaraxë
